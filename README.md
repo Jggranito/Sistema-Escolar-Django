@@ -49,6 +49,9 @@ Este é um sistema escolar desenvolvido em Django para o gerenciamento de Profes
 4. Execute o comando para aplicar as migrações (caso necessário):
    ```bash
    python manage.py migrate
-
+5. Inicie o servidor de desenvolvimento rodando o comando:
+    ```Bash
+    python manage.py runserver
+6. Acesse no seu navegador o endereço padrão: http://127.0.0.1:8000/.
 
 Aluno: João Gabriel de Oliveira Granito

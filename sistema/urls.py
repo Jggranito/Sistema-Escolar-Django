@@ -1,9 +1,12 @@
 from django.contrib import admin
-from django.urls import path
+from django.urls import include, path
+
+# ERRO 7 ENCONTRADO: sintax inválida para o caminho da rota de cadastro
+# CORREÇÃO: caminho corrigido
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('cadastro/', preciso mostrar a página cadastro.html),  # ERRO 4: sintaxe inválida. Deve ser: include('portal.urls') ou views.cadastro
+    path('cadastro/', include('portal.urls')),  # CORREÇÃO: caminho corrigido
 ]
 
 

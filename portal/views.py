@@ -1,5 +1,8 @@
 from django.shortcuts import render
 
+# ERRO 3 ENCONTRADO: caminho passado de forma incorreta com templates/, o djago já procura automaticamente na pasta templates
+# CORREÇÃO: caminho alterado para portal/index.html
+
 # GET, POST, PUT, DELETE
 # REQUEST <-> RESPONSE
 # RENDER -> RENDERIZAR
@@ -8,5 +11,13 @@ from django.shortcuts import render
 def index(request):  # É a request feita pelo usuário
     return render(
         request,
-        'templates/portal/index.html'  # ERRO 2: caminho errado. Deve ser 'portal/index.html'
+        'portal/index.html' # CORREÇÃO: caminho alterado para portal/index.html
+    )
+
+
+# FUNÇÃO DE CADASTRO ADICIONADA (APENAS PARA FUNCIONAR)
+def cadastro(request):
+    return render(
+        request,
+        'portal/cadastro.html'
     )

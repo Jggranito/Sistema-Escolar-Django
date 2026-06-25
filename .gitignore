@@ -1,0 +1,21 @@
+# Ambientes Virtuais
+venv/
+env/
+.venv/
+
+# Arquivos compilados do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Banco de dados local do SQLite
+db.sqlite3
+
+# Arquivos de mídia e uploads locais (se houver)
+media/
+
+# Configurações de IDEs (VSCode, PyCharm, etc)
+.vscode/
+.idea/
+*.swp

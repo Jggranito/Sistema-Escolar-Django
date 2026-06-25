@@ -2,10 +2,13 @@ from django.urls import path
 
 from portal import views
 
+# ERRO 6 ENCONTRADO: cadastro não existia em views.py
+# CORREÇÃO: foi criada a view cadastro em views.py
+
 # exemplo: path('index/', views.index)
 urlpatterns = [
     path('index/', views.index),
-    path('cadastro/', views.cadastro),  # ERRO 8: a view 'cadastro' não existe em views.py. Precisa ser criada ou esta linha deve ser removida
+    path('cadastro/', views.cadastro),  # CORREÇÃO: foi criada a view cadastro em views.py
 ]
 
 

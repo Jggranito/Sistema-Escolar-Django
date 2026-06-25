@@ -12,6 +12,9 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 
 from pathlib import Path
 
+# ERRO 8 ENCONTRADO: portal não estava registrado em INSTALLED_APPS
+# CORREÇÃO: portal registrado
+
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -37,7 +40,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    # ERRO 6: o app 'portal' não está registrado. Sem ele o Django não reconhece os models, migrations e templates do app.
+    'portal' # CORREÇÃO: portal registrado
 ]
 
 MIDDLEWARE = [
